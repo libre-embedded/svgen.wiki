@@ -7,3 +7,5 @@ Blue Grey colors: https://material.io/resources/color/#!/?view.left=0&view.right
 (https://material.io/design/color/the-color-system.html#tools-for-picking-colors)
 
 We need to try this in: https://material-foundation.github.io/material-theme-builder/#/custom
+
+should read up on color roles: https://m3.material.io/styles/color/the-color-system/color-roles
