@@ -20,3 +20,4 @@ Advanced color spaces:
 * https://onlinelibrary.wiley.com/doi/epdf/10.1002/col.22131
 * https://en.wikipedia.org/wiki/CIECAM02
 * https://observablehq.com/@jrus/cam16
+* https://en.wikipedia.org/wiki/Color_appearance_model#CAM16
