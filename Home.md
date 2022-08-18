@@ -15,3 +15,4 @@ https://github.com/material-foundation/material-color-utilities
 Advanced color spaces:
 * https://arxiv.org/pdf/1802.06067.pdf
 * https://github.com/nschloe/colorio/tree/main/articles/note-on-cam16
+* https://en.wikipedia.org/wiki/CIE_1931_color_space
