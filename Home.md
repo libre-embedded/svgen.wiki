@@ -18,3 +18,4 @@ Advanced color spaces:
 * https://en.wikipedia.org/wiki/CIE_1931_color_space
 * https://github.com/njsmith/colorspacious
 * https://onlinelibrary.wiley.com/doi/epdf/10.1002/col.22131
+* https://en.wikipedia.org/wiki/CIECAM02
