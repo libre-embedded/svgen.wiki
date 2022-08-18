@@ -11,3 +11,7 @@ We need to try this in: https://material-foundation.github.io/material-theme-bui
 should read up on color roles: https://m3.material.io/styles/color/the-color-system/color-roles
 
 https://github.com/material-foundation/material-color-utilities
+
+Advanced color spaces:
+* https://arxiv.org/pdf/1802.06067.pdf
+* https://github.com/nschloe/colorio/tree/main/articles/note-on-cam16
