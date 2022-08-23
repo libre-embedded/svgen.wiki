@@ -4,6 +4,7 @@ I've done enough research to understand that I'm better off using web-based colo
 
 Example tools:
 * https://color.adobe.com/explore
+* https://vis4.net/palettes/#/
 
 # Notes
 
