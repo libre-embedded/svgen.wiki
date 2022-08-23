@@ -1,3 +1,12 @@
+# Choosing Colors
+
+I've done enough research to understand that I'm better off using web-based color palette tools than trying to implement all of the math powering those things in Python. Most of them export to serializable formats that I could build data structures for if needed.
+
+Example tools:
+* https://color.adobe.com/explore
+
+# Notes
+
 Blue Grey colors: https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=607d8b&secondary.color=616161
 
 ![color-tool](https://user-images.githubusercontent.com/15205052/179711683-86d4a5b2-92f6-4586-9baf-ecf5beeb04ae.png)
